@@ -3,8 +3,8 @@ from torch import nn
 from torch.utils.data import DataLoader, TensorDataset
 import pandas as pd
 
-train_sheet = pd.read_excel("C:/Users/Krenn/OneDrive/Documentos/dados.xlsx")
-test_sheet = pd.read_excel("C:/Users/Krenn/OneDrive/Documentos/teste_dados.xlsx")
+train_sheet = pd.read_excel("train_data.xlsx")
+test_sheet = pd.read_excel("test_data.xlsx")
 
 train_features = train_sheet.iloc[:, :-1]
 train_labels = train_sheet.iloc[:, -1]
@@ -106,3 +106,5 @@ with torch.no_grad():
     pred = model(novo_t)
     for i, valor in enumerate(pred):
         print(f"Amostra {i}: {valor.item():.2f}")
+
+torch.save(model.state_dict(), 'umidity_data.pth')

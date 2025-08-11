@@ -9,7 +9,7 @@ from torch.utils.data import Dataset, DataLoader
 from nltk.stem.porter import PorterStemmer
 
 # Baixar tokenizer do NLTK
-nltk.download('punkt')
+nltk.download('punkt_tab')
 
 stemmer = PorterStemmer()
 
