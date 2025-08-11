@@ -1,0 +1,35 @@
+{
+    "intents": [
+        {
+            "tag": "saudacao",
+            "patterns": ["oi", "olá", "bom dia", "boa tarde", "e aí"],
+            "responses": ["Olá! Como posso ajudar?", "Oi! Tudo bem?", "Oi, como você está?"]
+        },
+        {
+            "tag": "despedida",
+            "patterns": ["tchau", "até logo", "falou", "até mais"],
+            "responses": ["Até logo!", "Tchau!", "Falou!"]
+        },
+        {
+            "tag": "peso_seco",
+            "patterns": [
+                "calcular peso seco",
+                "quanto é o peso seco",
+                "peso seco de",
+                "me diga o peso seco",
+                "qual o peso seco"
+            ],
+            "responses": ["Me diga a umidade e o peso úmido para eu calcular."]
+        },
+        {
+            "tag": "densidade",
+            "patterns": [
+                "calcular densidade",
+                "calcular massa específica",
+                "quanto é a densidade",
+                "quanto é a massa específica"
+            ],
+            "responses": ["Me fale a umidade, peso úmido da amostra, a temperatura e o peso do picnômetro, com e sem material."]
+        }
+    ]
+}
